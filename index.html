@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Insolence — Luxury Lingerie</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-links left">
+      <a href="#collection">Collection</a>
+      <a href="#about">Maison</a>
+    </div>
+    <a href="#home" class="brand-logo">Insolence</a>
+    <div class="nav-links right">
+      <a href="#about">About</a>
+      <a href="#cart" class="cart-link">Bag <span class="cart-count">2</span></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section id="home" class="hero">
+  <div class="hero-media">
+    <img src="https://i.ibb.co.com/9k1pvYKy/Gemini-Generated-Image-gc1axrgc1axrgc1a-copy.jpg" alt="Insolence hero" class="hero-img" />
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal">Paris — Spring 2026</p>
+    <h1 class="hero-title reveal">Insolence</h1>
+    <p class="hero-tagline reveal">Crafted for the woman who needs<br>no permission to feel beautiful.</p>
+    <a href="#collection" class="btn-insolence reveal">Explore Collection</a>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ========== MARQUEE ========== -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Handcrafted Silk &nbsp;&mdash;&nbsp; Parisian Artistry &nbsp;&mdash;&nbsp; Intimate Luxury &nbsp;&mdash;&nbsp; Sustainably Made &nbsp;&mdash;&nbsp; Handcrafted Silk &nbsp;&mdash;&nbsp; Parisian Artistry &nbsp;&mdash;&nbsp; Intimate Luxury &nbsp;&mdash;&nbsp; Sustainably Made &nbsp;&mdash;&nbsp;</span>
+  </div>
+</div>
+
+<!-- ========== FEATURED COLLECTIONS ========== -->
+<section id="collection" class="collections">
+  <div class="section-header reveal">
+    <p class="section-eyebrow">Spring / Summer 2025</p>
+    <h2 class="section-title">The Collections</h2>
+  </div>
+
+  <div class="collections-grid">
+    <div class="col-card reveal" data-delay="0">
+      <div class="col-img-wrap">
+        <img src="https://images.stockcake.com/public/d/b/9/db956d6f-b3a4-4df4-9b03-920d87c77796_large/delicate-fabric-touch-stockcake.jpg" alt="Lumière Collection" />
+        <div class="col-overlay">
+          <a href="#product" class="col-cta">View Lumière</a>
+        </div>
+      </div>
+      <div class="col-info">
+        <h3>Lumière</h3>
+        <p>Sheer silk organza, delicate as morning light</p>
+      </div>
+    </div>
+
+    <div class="col-card reveal" data-delay="150">
+      <div class="col-img-wrap">
+        <img src="https://missisleepycz.b-cdn.net/72056-home_default/nocni-kosile-donna-mari-tmave-modra.jpg" alt="Nocturne Collection" />
+        <div class="col-overlay">
+          <a href="#product" class="col-cta">View Nocturne</a>
+        </div>
+      </div>
+      <div class="col-info">
+        <h3>Nocturne</h3>
+        <p>Deep navy satin for the hours after dusk</p>
+      </div>
+    </div>
+
+    <div class="col-card reveal" data-delay="300">
+      <div class="col-img-wrap">
+        <img src="https://fleurofengland.com/cdn/shop/files/fleur-of-england-fleur-du-jour-blush-balcony-bra-1200410388.webp?v=1768487407&width=500" alt="Douceur Collection" />
+        <div class="col-overlay">
+          <a href="#product" class="col-cta">View Douceur</a>
+        </div>
+      </div>
+      <div class="col-info">
+        <h3>Douceur</h3>
+        <p>Blush lace whispered against warm skin</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EDITORIAL BREAK ========== -->
+<section class="editorial-break">
+  <div class="editorial-inner">
+    <div class="editorial-img-wrap reveal">
+      <img src="https://shopthemint.com/cdn/shop/files/105880.Make-It-Yours-Black-Ditsy-Floral-Blouse_1200x.jpg?v=1701973356" alt="Editorial" />
+    </div>
+    <div class="editorial-text reveal">
+      <p class="editorial-quote">"Luxury is the ease<br>of a t-shirt in the tropics."</p>
+      <p class="editorial-attr">— Giorgio Armani</p>
+      <p class="editorial-body">At Insolence, we believe a woman's most intimate garments should feel like a second skin — weightless, effortless, and unmistakably her.</p>
+      <a href="#about" class="btn-insolence-outline">Our Philosophy</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRODUCT PAGE ========== -->
+<section id="product" class="product-section">
+  <div class="section-header reveal">
+    <p class="section-eyebrow">New Arrival</p>
+    <h2 class="section-title">La Pièce de Résistance</h2>
+  </div>
+
+  <div class="product-grid">
+    <div class="product-images reveal">
+      <div class="product-main-img">
+        <img id="mainProductImg" src="https://images.unsplash.com/photo-1617019114583-affb34d1b3cd?w=900&auto=format&fit=crop&q=80" alt="Silk Corset Bralette" />
+      </div>
+      <div class="product-thumbs">
+        <img src="https://img.kwcdn.com/product/fancy/e893818e-6eea-4ce0-9ef0-e2427f19bfd9.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp" onclick="switchImg(this)" class="active" alt="view 1"/>
+        <img src="https://m.media-amazon.com/images/I/51Jk1vxP0kL._AC_UY1000_.jpg" onclick="switchImg(this)" alt="view 2"/>
+        <img src="https://n.nordstrommedia.com/it/5af1a3a1-9cf8-46d1-809a-574254ba91a9.jpeg?h=368&w=240&dpr=2" onclick="switchImg(this)" alt="view 3"/>
+      </div>
+    </div>
+
+    <div class="product-details reveal">
+      <p class="product-collection">Lumière Collection</p>
+      <h2 class="product-name">Silk Corset Bralette</h2>
+      <p class="product-price">€ 285</p>
+      <p class="product-desc">A whisper of ivory silk charmeuse, boned for structure and lined in the softest French cotton. Hand-finished at our Parisian atelier with antique gold hardware. Designed to be seen and felt.</p>
+
+      <div class="product-options">
+        <p class="option-label">Size</p>
+        <div class="size-grid">
+          <button class="size-btn active">XS</button>
+          <button class="size-btn">S</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">L</button>
+        </div>
+      </div>
+
+      <div class="product-options">
+        <p class="option-label">Shade</p>
+        <div class="swatch-grid">
+          <button class="swatch active" style="background:#f5ece6" title="Ivory"></button>
+          <button class="swatch" style="background:#e8b4b8" title="Blush"></button>
+          <button class="swatch" style="background:#2b3a55" title="Navy"></button>
+          <button class="swatch" style="background:#1a1a1a" title="Noir"></button>
+        </div>
+      </div>
+
+      <button class="btn-add-cart">Add to Bag</button>
+      <p class="product-note">Complimentary shipping on orders over €200. Returns within 14 days.</p>
+
+      <div class="product-accordion">
+        <div class="acc-item">
+          <button class="acc-head">Composition &amp; Care <span>+</span></button>
+          <div class="acc-body">100% Silk Charmeuse exterior, 100% French Cotton lining. Hand wash cold. Do not tumble dry. Iron on low.</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head">Sizing Guide <span>+</span></button>
+          <div class="acc-body">Our bralettes are cut true to size. For a relaxed fit, size up. XS: 32A–32B | S: 32C–34B | M: 34C–36B | L: 36C–38B.</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head">Delivery &amp; Returns <span>+</span></button>
+          <div class="acc-body">Free express delivery in 3–5 business days. Complimentary gift wrapping. Returns accepted within 14 days of delivery.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SHOP GRID (Collection page) ========== -->
+<section class="shop-section">
+  <div class="section-header reveal">
+    <p class="section-eyebrow">All Pieces</p>
+    <h2 class="section-title">Shop</h2>
+  </div>
+
+  <div class="shop-toolbar reveal">
+    <div class="shop-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="bra">Bras</button>
+      <button class="filter-btn" data-filter="briefs">Briefs</button>
+      <button class="filter-btn" data-filter="sets">Sets</button>
+      <button class="filter-btn" data-filter="nightwear">Nightwear</button>
+    </div>
+    <select class="sort-select">
+      <option>Sort: Featured</option>
+      <option>Price: Low to High</option>
+      <option>Price: High to Low</option>
+      <option>New Arrivals</option>
+    </select>
+  </div>
+
+  <div class="shop-grid">
+    <div class="shop-card reveal" data-category="bra" data-delay="0">
+      <div class="shop-img-wrap">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwjVvcpE97-RGPbvVHq9I-i-2NAmym82OdA&s" alt="Silk Bralette" />
+        <div class="shop-card-overlay">
+          <button class="shop-quick-add">Quick Add</button>
+        </div>
+      </div>
+      <div class="shop-card-info">
+        <h4>Silk Corset Bralette</h4>
+        <p class="shop-col">Lumière</p>
+        <p class="shop-price">€ 285</p>
+      </div>
+    </div>
+
+    <div class="shop-card reveal" data-category="sets" data-delay="80">
+      <div class="shop-img-wrap">
+        <img src="https://i.etsystatic.com/15075574/r/il/54327e/3254756481/il_fullxfull.3254756481_3guw.jpg" alt="Lace Set" />
+        <div class="shop-card-overlay">
+          <button class="shop-quick-add">Quick Add</button>
+        </div>
+      </div>
+      <div class="shop-card-info">
+        <h4>Guipure Lace Set</h4>
+        <p class="shop-col">Douceur</p>
+        <p class="shop-price">€ 420</p>
+      </div>
+    </div>
+
+    <div class="shop-card reveal" data-category="nightwear" data-delay="160">
+      <div class="shop-img-wrap">
+        <img src="https://marrysol.com/cdn/shop/files/blush-lace-bridal-robe-odry-1204-2.jpg?v=1766970209" alt="Satin Robe" />
+        <div class="shop-card-overlay">
+          <button class="shop-quick-add">Quick Add</button>
+        </div>
+      </div>
+      <div class="shop-card-info">
+        <h4>Long Satin Robe</h4>
+        <p class="shop-col">Nocturne</p>
+        <p class="shop-price">€ 395</p>
+      </div>
+    </div>
+
+    <div class="shop-card reveal" data-category="briefs" data-delay="240">
+      <div class="shop-img-wrap">
+        <img src="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1770987433-leset-dress-698f1f7c0bafa.jpg?crop=0.9045703839122486xw:1xh;center,top&resize=980:*" alt="French Brief" />
+        <div class="shop-card-overlay">
+          <button class="shop-quick-add">Quick Add</button>
+        </div>
+      </div>
+      <div class="shop-card-info">
+        <h4>French Lace Brief</h4>
+        <p class="shop-col">Douceur</p>
+        <p class="shop-price">€ 145</p>
+      </div>
+    </div>
+
+    <div class="shop-card reveal" data-category="bra" data-delay="0">
+      <div class="shop-img-wrap">
+        <img src="https://i5.walmartimages.com/seo/Varsbaby-Women-s-Demi-Cup-Bra-Thongs-Garters-Stocking-Lingerie-Set_23b73876-6f39-4698-bf1c-9e9cc0d4911e.0c4313406daebf1a36c31c4721e9e234.jpeg" alt="Demi Bra" />
+        <div class="shop-card-overlay">
+          <button class="shop-quick-add">Quick Add</button>
+        </div>
+      </div>
+      <div class="shop-card-info">
+        <h4>Demi-cup Bra</h4>
+        <p class="shop-col">Lumière</p>
+        <p class="shop-price">€ 220</p>
+      </div>
+    </div>
+
+    <div class="shop-card reveal" data-category="nightwear" data-delay="80">
+      <div class="shop-img-wrap">
+        <img src="https://www.nocturnemelbourne.com.au/cdn/shop/files/0J5A6474_1.jpg?v=1765145500&width=1946" alt="Slip Dress" />
+        <div class="shop-card-overlay">
+          <button class="shop-quick-add">Quick Add</button>
+        </div>
+      </div>
+      <div class="shop-card-info">
+        <h4>Silk Slip Dress</h4>
+        <p class="shop-col">Nocturne</p>
+        <p class="shop-price">€ 510</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="about-section">
+  <div class="about-hero reveal">
+    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1600&auto=format&fit=crop&q=80" alt="Atelier" />
+    <div class="about-hero-overlay">
+      <h2>The Maison</h2>
+    </div>
+  </div>
+
+  <div class="about-body">
+    <div class="about-text reveal">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">Born in Paris.<br>Worn in Silence.</h2>
+      <p>Insolence was born in a small Marais atelier in 2018, from a single belief: that a woman's most private garments deserve the same reverence as her finest couture. Our founder, Élise Marchand, trained under three generations of French corsetières before crafting the first Insolence piece — a silk bralette in ivory, for herself.</p>
+      <p>Today, every piece is still hand-finished in Paris. Every seam is considered. Every clasp is placed with intention. We use only certified organic silk, reclaimed lace from Calais, and dyes that are kind to skin and earth alike.</p>
+      <p>Insolence is not about being seen. It is about how you feel, alone, in the quiet of morning light.</p>
+    </div>
+
+    <div class="about-values reveal">
+      <div class="value-item">
+        <span class="value-num">01</span>
+        <h4>Atelier-Made</h4>
+        <p>Every piece is hand-finished in our Marais atelier by skilled artisans who have spent decades perfecting their craft.</p>
+      </div>
+      <div class="value-item">
+        <span class="value-num">02</span>
+        <h4>Organic Materials</h4>
+        <p>We source only GOTS-certified organic silk, Calais lace, and non-toxic dyes. Luxury that respects you and the planet.</p>
+      </div>
+      <div class="value-item">
+        <span class="value-num">03</span>
+        <h4>Timeless Design</h4>
+        <p>We release two collections per year — not to follow trends, but to honour enduring femininity and quiet confidence.</p>
+      </div>
+    </div>
+
+    <div class="about-editorial reveal">
+      <img src="https://images.unsplash.com/photo-1596783074918-c84cb06531ca?w=1200&auto=format&fit=crop&q=80" alt="Atelier detail" />
+    </div>
+  </div>
+</section>
+
+<!-- ========== CART ========== -->
+<section id="cart" class="cart-section">
+  <div class="section-header reveal">
+    <p class="section-eyebrow">Your Selection</p>
+    <h2 class="section-title">Shopping Bag</h2>
+  </div>
+
+  <div class="cart-inner">
+    <div class="cart-items reveal">
+      <div class="cart-item">
+        <img src="https://tsarskayacorset.com/image/cache/catalog/LBK30102025/part%202%20done/LBK2723%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F-582x776.jpg" alt="Silk Bralette" />
+        <div class="cart-item-details">
+          <h4>Silk Corset Bralette</h4>
+          <p>Lumière Collection &nbsp;·&nbsp; Ivory &nbsp;·&nbsp; S</p>
+          <div class="cart-qty">
+            <button>−</button><span>1</span><button>+</button>
+          </div>
+        </div>
+        <div class="cart-item-price">
+          <p>€ 285</p>
+          <button class="cart-remove">Remove</button>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="https://levin.com.bd/cdn/shop/files/2_0a91eb18-15ca-403b-b1e7-f13a2ecfab6e.jpg?v=1772013675&width=1200" alt="French Brief" />
+        <div class="cart-item-details">
+          <h4>French Lace Brief</h4>
+          <p>Douceur Collection &nbsp;·&nbsp; Blush &nbsp;·&nbsp; S</p>
+          <div class="cart-qty">
+            <button>−</button><span>2</span><button>+</button>
+          </div>
+        </div>
+        <div class="cart-item-price">
+          <p>€ 290</p>
+          <button class="cart-remove">Remove</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-summary reveal">
+      <h3>Order Summary</h3>
+      <div class="summary-row"><span>Subtotal</span><span>€ 575</span></div>
+      <div class="summary-row"><span>Shipping</span><span>Complimentary</span></div>
+      <div class="summary-row"><span>Gift Wrapping</span><span>Included</span></div>
+      <div class="summary-row total"><span>Total</span><span>€ 575</span></div>
+
+      <div class="promo-wrap">
+        <input type="text" placeholder="Gift code or promo" />
+        <button>Apply</button>
+      </div>
+
+      <button class="btn-checkout">Proceed to Checkout</button>
+      <p class="checkout-note">Secure checkout · Free returns · Discreet packaging</p>
+
+      <div class="payment-icons">
+        <span>Visa</span>
+        <span>MC</span>
+        <span>Amex</span>
+        <span>PayPal</span>
+        <span>Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NEWSLETTER ========== -->
+<section class="newsletter-section">
+  <div class="newsletter-inner reveal">
+    <p class="section-eyebrow">Stay Close</p>
+    <h2>Join the Inner Circle</h2>
+    <p>Early access to new collections, intimate brand stories, and a gift on your first order.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Your email address" />
+      <button>Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Insolence</p>
+      <p class="footer-tagline">Parisian Lingerie Since 2018</p>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h5>Shop</h5>
+      <a href="#">New Arrivals</a>
+      <a href="#">Collections</a>
+      <a href="#">Sets</a>
+      <a href="#">Nightwear</a>
+      <a href="#">Gift Cards</a>
+    </div>
+    <div class="footer-links">
+      <h5>Maison</h5>
+      <a href="#">Our Story</a>
+      <a href="#">Atelier</a>
+      <a href="#">Sustainability</a>
+      <a href="#">Press</a>
+    </div>
+    <div class="footer-links">
+      <h5>Help</h5>
+      <a href="#">Sizing Guide</a>
+      <a href="#">Shipping & Returns</a>
+      <a href="#">Care Guide</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Dev-Shofiqur | All rights reserved. &nbsp;·&nbsp; <a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></p>
+    <p>Designed with love in Paris</p>
+  </div>
+</footer>
+
+<!-- ========== BACK TO TOP ========== -->
+<button id="backToTop" title="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
